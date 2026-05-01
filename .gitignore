@@ -1,0 +1,8 @@
+﻿vendor/
+.env
+.env.local
+*.log
+*.cache
+/node_modules
+.DS_Store
+Thumbs.db
